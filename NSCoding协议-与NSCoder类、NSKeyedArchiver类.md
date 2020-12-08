@@ -1,4 +1,4 @@
-1、NSCopying协议使用.   
+1、NSCoding协议使用.   
 ```
 //遵循NSCoding协议
 @interface HYCoding : NSObject <NSCoding>      

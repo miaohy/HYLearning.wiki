@@ -1,0 +1,9 @@
+1、缓存
+数据model如果足够小，可以缓存在内存或者文件
+2、避免多执行不必要的代码，比如能用成员变量的就不用属性，减少调用setter与getter方法，及retain与release次数，weak变量、strong变量等，autorelesasepool
+3、容器方法corefoundation中的比foudation中的效率就高
+4、能用内联函数就用内联函数，因为内联函数是直接将代码嵌入在函数中的，避免函数跳转开销
+5、能用c函数尽量用静态函数，避免oc的消息发送机制开销
+6、减少循环引用次数
+7、条件判断时能用switch，dictionary的，少用if
+8、能避免kvc、kvo的尽量避免，这些都会带来很多额外处理代码
